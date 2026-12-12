@@ -1,7 +1,7 @@
 # Measure Integration Real Analysis
 Axler 2020
 
-Bring on the pain!
+I am a proud fangirl, I will buy Prof. Axler's books on principle.
 
 AI usage disclosure: 
 
